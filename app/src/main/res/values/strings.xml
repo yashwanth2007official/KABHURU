@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">KABHURU</string>
+    <string name="welcome">Welcome!</string>
+    <string name="create_identity">Create your secure identity</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="generate_id">Generate Secure ID</string>
+    <string name="add_friend">Add Friend</string>
+    <string name="name">Name</string>
+    <string name="six_digit_code">6-Digit Code</string>
+    <string name="add">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="mesh_mode">Mesh Mode</string>
+    <string name="server_mode">Server Mode</string>
+    <string name="type_message">Type a message…</string>
+    <string name="my_code">MY CODE: %1$s</string>
+    <string name="no_contacts">No contacts yet. Add someone by their code!</string>
+</resources>
